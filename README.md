@@ -18,7 +18,7 @@ running container.
 **[SecureAuth.Api](https://github.com/MaxymSolonyshyn/SecureAuth.Api)** · ASP.NET Core (.NET 10)<br>
 Authentication and authorization API: email confirmation, password and Google sign-in, refresh
 token rotation with reuse detection, revocable access tokens, roles and user administration.
-176 integration tests, MySQL migrations tested in Docker, CI on every push.
+180 integration tests, MySQL migrations tested in Docker, CI on every push.
 
 **[industrial-business-site](https://github.com/MaxymSolonyshyn/industrial-business-site)** · Next.js 16 · React 19 · TypeScript<br>
 Bilingual (English / Italian) business website with animated sections, a map and a contact form

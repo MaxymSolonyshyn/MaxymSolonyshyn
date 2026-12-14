@@ -20,6 +20,11 @@ Authentication and authorization API: email confirmation, password and Google si
 token rotation with reuse detection, revocable access tokens, roles and user administration.
 176 integration tests, MySQL migrations tested in Docker, CI on every push.
 
+**[industrial-business-site](https://github.com/MaxymSolonyshyn/industrial-business-site)** · Next.js 16 · React 19 · TypeScript<br>
+Bilingual (English / Italian) business website with animated sections, a map and a contact form
+that validates on both client and server, escapes HTML and rate-limits requests. Analytics loads
+only after cookie consent; sitemap, Open Graph images and structured data for SEO; unit tests and CI.
+
 ### Contact
 
 [LinkedIn](https://www.linkedin.com/in/maksym-solonyshyn-188215348) · [maxymsolonyshyn@gmail.com](mailto:maxymsolonyshyn@gmail.com)

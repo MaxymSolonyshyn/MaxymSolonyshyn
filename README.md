@@ -22,4 +22,4 @@ token rotation with reuse detection, revocable access tokens, roles and user adm
 
 ### Contact
 
-[maxymsolonyshyn@gmail.com](mailto:maxymsolonyshyn@gmail.com)
+[LinkedIn](https://www.linkedin.com/in/maksym-solonyshyn-188215348) · [maxymsolonyshyn@gmail.com](mailto:maxymsolonyshyn@gmail.com)
